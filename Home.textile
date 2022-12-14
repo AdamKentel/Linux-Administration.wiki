@@ -1,0 +1,7 @@
+Welcome to my documentation page for assignments.
+[Installing CentOS.docx](https://github.com/AdamKentel/Linux-Administration/files/10226366/Installing.CentOS.docx)
+[Installing Ubuntu Server.docx](https://github.com/AdamKentel/Linux-Administration/files/10226367/Installing.Ubuntu.Server.docx)
+[GrepLabDocumentation.docx](https://github.com/AdamKentel/Linux-Administration/files/10226300/GrepLabDocumentation.docx)
+[sedLabDocumentation.docx](https://github.com/AdamKentel/Linux-Administration/files/10226297/sedLabDocumentation.docx)
+[awkLabDocumentation.docx](https://github.com/AdamKentel/Linux-Administration/files/10226299/awkLabDocumentation.docx)
+
