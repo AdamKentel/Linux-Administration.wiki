@@ -1,1 +1,1 @@
-For more about the creator adamkentel8.wordpress.com
+For more about the creator visit [his portfolio](adamkentel8.wordpress.com).
