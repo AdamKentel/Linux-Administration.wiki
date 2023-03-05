@@ -1,0 +1,1 @@
+For more about the creator adamkentel8.wordpress.com
