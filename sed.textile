@@ -1,3 +1,3 @@
-This is a simple introduction to using sed.
+This is a simple introduction to using sed. 
 
 [sedLabDocumentation.docx](https://github.com/AdamKentel/Linux-Administration/files/10226559/sedLabDocumentation.docx)
