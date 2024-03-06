@@ -1,5 +1,3 @@
 Welcome to my documentation page for my assignments.
 
-All documentation available in sidebar.
-
-
+All documentation available in sidebar. 
